@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8. 이미지</title>
+</head>
+<body>
+    <h4>아케미쨩 이미지 태그</h4>
+    <!--
+        1. 절대경로 : 최상위 경로(루트)를 기준으로 파일이 위치한 경로 정보를 입력.
+        http://127.0.0.1:5500/08.%EC%9D%B4%EB%AF%B8%EC%A7%80.html
+        2. 상대경로 : 현재 html이 위치한 경로를 기준으로 파일의 경로 정보를 입력.  
+    -->
+
+   <!-- 절대경로 방식- <img src="C:/PR/HTML/img" alt="">    -->
+    <!-- 절대경로 방식으로 쓰면 큰일나요!! 여러분의 머릿속에서 지우셔야 합니다. 유지보수의 문제 때문에 안 씀.-->
+    <img src = "./img/logo.png" alt="근육질의 유치원생 여자아이 이미지" width="50%" title="근육질이미지">
+<!-- 상대경로 방식    <img src = ". : 현재경로. / : ???img/log/png" alt="" > -->
+    <img
+        src = "http://domain.com?id=admin&pw=1234"    
+        alt="로고이미지"
+        width="50%"
+        title="로고이미지입니다.">
+ 
+</body>
+</html>
